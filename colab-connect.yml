@@ -803,4 +803,4 @@ jobs:
       - name: GPU work (placeholder)
         run: |
           echo "Your direct GPU job runs here on the Colab machine."
-          ls -la /content/ 2>/dev/null | head -30
+          ls -la /content/ 2>/dev/null | head -30 
